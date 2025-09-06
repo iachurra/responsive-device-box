@@ -1,0 +1,104 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;;
+}
+
+.device-box::after{
+    content: "Default";
+    display: block;
+    font-size: 2em;
+    text-align: center;
+    padding: 60px;
+    background: lightgray;
+    border: 3px solid black;
+
+    /* Animation */
+    opacity: 0;
+    animation: fadeInBase 0.8s ease forwards;
+}
+
+
+/* Mobile View */
+@media (max-width: 599px){
+    .device-box::after{
+        content: "Mobile Device";
+        font-size: 1.5em;
+        background-color: lightblue;
+        animation-name: fadeinmobile;
+    }
+}
+
+/* Tablet View */
+@media (min-width: 600px) and (max-width: 899px){
+    .device-box::after{
+        content: "Tablet Device";
+        background-color: lightgreen;
+        border: dotted 3px black;
+        animation-name: fadeIntablet;
+    }
+}
+/* Desktop View */
+@media (min-width: 900px){
+    .device-box::after{
+        content: "Desktop Device";
+        background-color: lightcoral;
+        border: double 5px black;
+        justify-content: center;
+        padding: 20px;
+        animation-name: fadeIndesktop;
+    }
+}
+/* Ultra-wide View */
+@media (min-width: 1200px){
+    .device-box::after{
+        content: "Ultra-wide Device";
+        background-color: lightgoldenrodyellow;
+        border: dashed 5px black;
+        padding: 10px;
+        animation-name: fadeInultrawide;
+    }
+}
+
+@keyframes fadeInBase{
+    from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }    
+}
+@keyframes fadeinmobile{
+   from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }      
+}
+@keyframes fadeIntablet{
+   from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }      
+}
+@keyframes fadeIndesktop{
+   from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }      
+}
+@keyframes fadeInultrawide{
+   from{
+        opacity: 0;
+    }
+    to{
+        opacity: 1;
+    }      
+}
